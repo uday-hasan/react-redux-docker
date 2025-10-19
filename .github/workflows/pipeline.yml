@@ -32,6 +32,6 @@ jobs:
         with:
           image: udayhasan15/react-redux-docker
           registry: docker.io
-          dockerfile: Dockerfile.ci
+          dockerfile: Dockerfile
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
