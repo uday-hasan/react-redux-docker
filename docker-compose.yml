@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: app-react-redux
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/home/react-redux
+      - /home/react-redux/node_modules
+    environment:
+      - NODE_ENV=development
+    command: bun run dev -- --host
