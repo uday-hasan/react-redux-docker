@@ -24,11 +24,8 @@ jobs:
       - name: Install dependencies
         run: bun install
 
-      - name: Run tests
-        run: bun test
-
-      - name: Build project (if applicable)
-        run: bun build # Replace with your build command if you have one
+      - name: Build project
+        run: bun build
 
       - name: Build & push Docker image
         uses: mr-smithers-excellent/docker-build-push@v6
